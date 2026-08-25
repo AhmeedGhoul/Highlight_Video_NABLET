@@ -1,0 +1,100 @@
+# Python Virtual Environments
+.venv_ocr/
+.venv_asr/
+.venv_llm/
+.venv_main/
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Processing Directory (temporary files)
+processing/
+!processing/.gitkeep
+
+# Model Cache (Hugging Face, etc.)
+.cache/
+models/
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.pth
+
+# Video Files (don't commit large media)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+
+# Audio Files
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# JSON Results (temporary outputs)
+processing/*.json
+
+# Logs
+*.log
+*.log.*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python Distribution
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment Variables
+.env
+.env.local
+
+# Ollama Models (if stored locally)
+ollama_models/
+
+# Temporary Files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# PaddleOCR Cache
+~/.paddleocr/
+
+# Hugging Face Cache
+~/.cache/huggingface/
+
+# Git LFS (if you decide to use it later)
+*.lfs
+
+# Documentation (if you don't want them in git)
+*.md
+!README.md

@@ -1,0 +1,2 @@
+paddleocr==3.7.0
+opencv-python>=4.10

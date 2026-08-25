@@ -1,0 +1,26 @@
+# ASR worker dependencies (.venv_asr)
+# Install with:  pip install -r requirements-asr.txt
+
+# PyTorch — CUDA 12.6 build (matches installed version)
+torch==2.7.1+cu126
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+# Qwen3-ASR model + forced aligner
+# Pin to the exact version that ships qwen_asr.Qwen3ASRModel
+qwen-asr==0.0.6
+
+# Silero VAD
+silero-vad==6.2.1
+
+# Audio / numerics
+numpy>=2.0
+scipy>=1.14
+soundfile>=0.13
+
+# HuggingFace ecosystem
+transformers>=4.51.0
+safetensors>=0.5
+huggingface_hub>=0.30
+
+# Misc
+tqdm>=4.66
